@@ -1,0 +1,15 @@
+# Ejecutables y salidas
+*.exe
+*.o
+*.mod
+fortran/newton
+fortran/simpson
+fortran/romberg
+fortran/interpolacion
+fortran/quicksort
+*.txt
+!requirements.txt
+
+__pycache__/
+*.pyc
+.venv/
